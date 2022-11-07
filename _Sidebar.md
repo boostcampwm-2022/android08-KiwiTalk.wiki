@@ -9,9 +9,8 @@
 - 🎞 [ERD]
 
 # 🤡 Ground Rule
-- 🧐 [팀 규칙]
+- 🧐 [팀 규칙](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - 💸 [협업]
-- 🍚 [밥]
 
 # ✏️ Convention
 - ⌨ [코딩 컨벤션]

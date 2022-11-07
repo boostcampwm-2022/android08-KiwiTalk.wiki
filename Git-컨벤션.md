@@ -1,11 +1,11 @@
 
 ## branch naming
-<img src="https://i.imgur.com/SuEdspM.png" width=600/>
 
-main - develop - feature 브랜치를 사용
+main - sprint/weekN - feature 브랜치를 사용
 
 ### feature 브랜치 네이밍
 : feature/#<issue_number>
+
 
 ## Commit message
 
@@ -91,10 +91,15 @@ issue 와 동일하게 작성
 
 #### Changes
 <!-- - pr에서 변경된 내용 ex) 월단위 달력 디자인 변경 -->
+**UI**
+
+**기능**
+
+**내부 구현**
 
 #### screenshot
 <!-- - 변경된 내용과 관련된 스크린샷(보이지 않는 경우 생략) -->
 
-#### testchecklist(가능?)
+#### testchecklist(optional)
 <!-- - 테스트 코드를 작성한경우 리스트업 -->
 ```

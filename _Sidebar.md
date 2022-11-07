@@ -2,7 +2,7 @@
 
 - 🧩 [기획]
 - 📋 요구사항
-  - [figma]
+  - [figma](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
   - [google sheet]
 - 🎨 [프로토타입]
 - 🏁 [간트차트]

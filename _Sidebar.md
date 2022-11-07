@@ -22,15 +22,3 @@
 - 🖥 [개발 환경]
 
 # 📆 Daily Scrum
-
-<details>
-<summary><b>1주차</b></summary>
-<div markdown="1">   
-
-- [Day2 스크럼]()
-- [Day3 스크럼]()
-- [Day4 스크럼]()
-- [Day5 스크럼]()
-
-</div>
-</details>

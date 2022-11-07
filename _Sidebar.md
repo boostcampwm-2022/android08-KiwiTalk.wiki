@@ -1,11 +1,11 @@
 # 🧨 Project
 
-- 🧩 [기획]
+- 🧩 [기획](https://github.com/boostcampwm-2022/android08-KiwiTalk/discussions/1)
 - 📋 요구사항
   - [figma](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
   - [google sheet]
-- 🎨 [프로토타입]
-- 🏁 [간트차트]
+- 🎨 [프로토타입](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
+- 🏁 [간트차트](https://github.com/orgs/boostcampwm-2022/projects/12/views/1)
 - 🎞 [ERD]
 
 # 🤡 Ground Rule

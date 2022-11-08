@@ -22,3 +22,5 @@
 - 🖥 [개발 환경]
 
 # 📆 Daily Scrum
+- [0주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#0%EC%A3%BC%EC%B0%A8)
+- [1주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1%EC%A3%BC%EC%B0%A8)

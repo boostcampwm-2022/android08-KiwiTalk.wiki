@@ -31,8 +31,10 @@ footer(option)
 - **refactor:** 코드 리팩터링
 - **test:** 테스트 코드가 추가되거나 리팩터링 시 사용하며 프로덕션 코드는 변경되지 않는다.
 - **chore:** 프로젝트 환경설정 변경, 빌드 구성 변경 등에 사용되며 프로덕션 코드는 변경되지 않는다.
-- **layout**
-- **res**
+- **layout:** 
+- **res:** 사진 추가 등
+- **design:** seletor 등 추가함
+- **create:** 빈 파일 생성
 
 ### subject
 - ex Issue#14 feat: 각 문단의 그룹과 순서를 변경

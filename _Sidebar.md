@@ -30,8 +30,7 @@
 - [3주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%A3%BC%EC%B0%A8)
 
 # 🚀 [기술 공유](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
-- [K001 김경연](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0#k001-%EA%B9%80%EA%B2%BD%EC%97%B0)
-- [K019 박재홍](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0#k019-%EB%B0%95%EC%9E%AC%ED%99%8D)
-- [K047 정철주](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0#k047-%EC%A0%95%EC%B2%A0%EC%A3%BC)
-- [K061 최우석](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0#k061-%EC%B5%9C%EC%9A%B0%EC%84%9D)
-
+- K001 김경연
+- K019 박재홍
+- K047 정철주
+- K061 최우석

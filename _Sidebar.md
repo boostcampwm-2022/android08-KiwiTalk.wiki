@@ -7,7 +7,6 @@
   - [feature list](https://docs.google.com/spreadsheets/d/1p7ZB_b-1ZCFa2IyjEL_S0-OuXHwcybKQwu1ruWJso2E/edit#gid=852417965)
 - 🎨 [프로토타입](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
 - 🏁 [간트차트](https://github.com/orgs/boostcampwm-2022/projects/12/views/1)
-- 🎞 [ERD]
 
 #  Ground Rule
 - 🧐 [팀 규칙](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
@@ -18,16 +17,13 @@
 - ⌨ [코딩 컨벤션](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 🌳 [Git 컨벤션](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-# ⚙ Setting
-- 🛠 [프로젝트 설정]
-- 🖥 [개발 환경]
-
 # 📆 Daily Scrum
 - [주간회고](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 - [0주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#0%EC%A3%BC%EC%B0%A8)
 - [1주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#2%EC%A3%BC%EC%B0%A8)
 - [3주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#3%EC%A3%BC%EC%B0%A8)
+- [4주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#4%EC%A3%BC%EC%B0%A8)
 
 # 🚀 [기술 공유](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0)
 - [K001 김경연](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0#k001-%EA%B9%80%EA%B2%BD%EC%97%B0)

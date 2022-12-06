@@ -8,7 +8,7 @@
 - 🎨 [프로토타입](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
 - 🏁 [간트차트](https://github.com/orgs/boostcampwm-2022/projects/12/views/1)
 
-#  Ground Rule
+# ✅ Ground Rule
 - 🧐 [팀 규칙](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - ⚓ [작업 등록 방식](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%E2%9A%93-%EC%9E%91%EC%97%85-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EC%8B%9D)
 - 💸 [협업](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%ED%98%91%EC%97%85)

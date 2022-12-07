@@ -1,7 +1,6 @@
 # 🗂Project
 
 - 🧩 [기획](https://github.com/boostcampwm-2022/android08-KiwiTalk/discussions/1)
-- 📋 요구사항
   - [figma](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
   - [feature description](https://docs.google.com/presentation/d/1RaX7Baly0mQbpzs7B4RCWm2FFGcUjxyNYxn-gZ_5AHU/edit) 
   - [feature list](https://docs.google.com/spreadsheets/d/1p7ZB_b-1ZCFa2IyjEL_S0-OuXHwcybKQwu1ruWJso2E/edit#gid=852417965)

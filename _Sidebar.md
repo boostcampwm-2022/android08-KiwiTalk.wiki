@@ -17,11 +17,11 @@
 - 🌳 [Git 컨벤션](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 🏃 Sprint 계획
-- 1주차
 - [2주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/221114-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [3주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/221121-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [4주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/221128-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [5주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/221205-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [6주차](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/221212-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 
 # 📆 Daily Scrum
 - [주간회고](https://github.com/boostcampwm-2022/android08-KiwiTalk/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)

@@ -5,7 +5,7 @@
   - [figma](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
   - [feature description](https://docs.google.com/presentation/d/1RaX7Baly0mQbpzs7B4RCWm2FFGcUjxyNYxn-gZ_5AHU/edit) 
   - [feature list](https://docs.google.com/spreadsheets/d/1p7ZB_b-1ZCFa2IyjEL_S0-OuXHwcybKQwu1ruWJso2E/edit#gid=852417965)
-- 🎨 [프로토타입](https://www.figma.com/file/RvweHH7PsyP3Rrp6O8LYH4/%EC%B4%88%EC%95%88?node-id=0%3A1)
+- 🎨 [프로토타입](https://www.figma.com/proto/RvweHH7PsyP3Rrp6O8LYH4/KiwiTalk-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=55%3A1303&scaling=scale-down&page-id=0%3A1&starting-point-node-id=55%3A1303)
 - 🏁 [간트차트](https://github.com/orgs/boostcampwm-2022/projects/12/views/1)
 
 # ✅ Ground Rule
